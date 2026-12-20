@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, cite the software and identify the split and evaluation protocol."
+title: RecommissionBench
+version: 1.0.0
+date-released: 2026-12-20
+authors:
+  - family-names: Moyya
+    given-names: Vinsy
+repository-code: "https://github.com/vinsymoyya/recommission-bench"
+url: "https://www.kaggle.com/benchmarks/vinsymoyya/recommissionbench"
+license: Apache-2.0
+keywords:
+  - engineering design
+  - optimization
+  - artificial intelligence
+  - benchmarking

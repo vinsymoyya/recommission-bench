@@ -76,6 +76,12 @@ if __name__ == "__main__":
     evaluator.mkdir(exist_ok=True)
     write_rows(evaluator / "targets.jsonl", ({"id": r["project"]["id"],
                "project_sha256": digest(r["project"]), "target": r["target"]} for r in demo))
+    table(evaluator / "crew_limits.csv", [
+        {"project": r["project"]["id"], "phase": phase,
+         "relaxed_cost": r["uncoupled"][phase], "district_cost": r["target"][phase],
+         "increase": r["target"][phase] - r["uncoupled"][phase]}
+        for r in demo if r["project"]["kind"] == "district" for phase in "AB"
+    ])
     example = evaluator / "examples"
     example.mkdir(exist_ok=True)
     for r in [demo[0], next(x for x in demo if x["project"]["kind"] == "district")]:

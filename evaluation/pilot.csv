@@ -1,0 +1,23 @@
+run,version,model,project,pass,answer_characters,schema_error,a_feasible,a_cost,a_violation,a_optimal,b_feasible,b_cost,b_violation,inputTokens,outputTokens,inputTokensCostNanodollars,outputTokensCostNanodollars,totalBackendLatencyMs
+10199271,1,anthropic/claude-opus-5-5@default,cooling-probe-000,True,131,,True,1502,,True,True,1681,,1225,11020,4900000,220400000,101707
+10199183,1,google/gemini-3.8-flash,cooling-probe-000,True,131,,True,1502,,True,True,1681,,921,28206,690750,105772500,161355
+10199231,1,google/gemini-4-argon-vertex,cooling-probe-000,False,119,,False,,feeder,False,,,,958,74,3832000,1480000,3023
+10199234,1,openai/gpt-oss-120b,cooling-probe-000,False,218,,False,,storage,False,,,,906,18932,81540,6815520,66335
+10199224,1,anthropic/claude-opus-5-5@default,district-stress-000,False,0,schema,,,,,,,,6309,64005,25236000,1280000000,553480
+10199196,1,google/gemini-3.8-flash,district-stress-000,False,1760,,True,11508,,False,False,,deck,5213,48935,3909750,183506250,273778
+10199225,1,google/gemini-4-argon-vertex,district-stress-000,False,901,,False,,deck,,,,,5252,694,21008000,13880000,11937
+10199222,1,openai/gpt-6.3-astra,district-stress-000,False,901,,True,10244,,False,False,,terminal,4789,7744,38312000,309760000,163998
+10199228,1,openai/gpt-oss-120b,district-stress-000,False,388,,False,,path count,,,,,4850,3582,436500,1289520,12528
+10199226,1,xai/grok-4.7,district-stress-000,False,329,schema,,,,,,,,6151,16145,12302000,96870000,145085
+10199271,1,anthropic/claude-opus-5-5@default,gantry-probe-000,True,131,,True,1045,,True,True,1216,,1267,9463,5068000,189260000,86630
+10199183,1,google/gemini-3.8-flash,gantry-probe-000,True,119,,True,1045,,True,True,1216,,971,28942,728250,108532500,156097
+10199231,1,google/gemini-4-argon-vertex,gantry-probe-000,False,131,,True,1135,,False,True,1113,,1006,79,4024000,1580000,3192
+10199234,1,openai/gpt-oss-120b,gantry-probe-000,False,218,,True,1181,,False,False,,stage/ramp,940,22351,84600,8046360,79590
+10199271,1,anthropic/claude-opus-5-5@default,power-probe-000,False,131,,True,1243,,True,True,1344,,1214,17826,4856000,356520000,165854
+10199183,1,google/gemini-3.8-flash,power-probe-000,False,119,,True,1249,,False,True,1344,,919,46283,689250,173561250,250436
+10199231,1,google/gemini-4-argon-vertex,power-probe-000,False,119,,False,,roof,False,,,,956,74,3824000,1480000,2972
+10199234,1,openai/gpt-oss-120b,power-probe-000,False,218,,False,,storage,False,,,,909,9570,81810,3445200,22544
+10199271,1,anthropic/claude-opus-5-5@default,water-probe-000,True,131,,True,1406,,True,True,1818,,1232,17905,4928000,358100000,164135
+10199183,1,google/gemini-3.8-flash,water-probe-000,False,230,,False,,head/flow,False,,,,941,1805,705750,6768750,11360
+10199231,1,google/gemini-4-argon-vertex,water-probe-000,False,119,,False,,head/flow,False,,,,976,74,3904000,1480000,4503
+10199234,1,openai/gpt-oss-120b,water-probe-000,False,218,,True,1441,,False,False,,contract,922,20908,82980,7526880,77982
