@@ -1,5 +1,7 @@
 # RecommissionBench v1 results
 
+**Update with code execution** — [Nine models solved the same district with Python](TOOLS.md). This page preserves the earlier direct-response experiment. Its zero passes cannot be used to describe performance with tools.
+
 ## Direct-response pilot · 20 December 2026
 
 **No completed run solved the district stress project in this pilot.** This is one shared project with one completed attempt per model. Two outputs failed the JSON contract, one supplied an incorrect number of paths and three failed physical or economic checks. The pilot cannot establish universal failure, a stable model ranking or comparative difficulty against PLE.
@@ -45,7 +47,7 @@ The denominator is all 144 public single-plant projects, 48 per scale. The numbe
 
 The capital-first control selects the lowest purchase bill that permits an optimal schedule for that kit in each phase. It returned feasible pairs on 132 projects. In 12 cases its initial choice had no valid revision. The perfect-information control sees the future at hour zero. Only 28 pairs survived replay because divergent early actions are disallowed. Copying the incumbent deliberately violates every recall and serves as a negative control. None of these procedures represents a language model.
 
-All 12 public district problems have a positive [crew constraint cost](evaluation/crew_limits.csv) in each phase. The increment over uncoupled optimization ranges from 29 to 596 cost units in A and 32 to 307 in B. These are generation checks because the sampler deliberately retains only projects with an active trade-off. Independent enumeration of all 48 public and 32 private single-plant probes agreed on both optimal costs and the initial kit. The private projects have no reported LLM score.
+All 12 public district problems have a positive [crew constraint cost](evaluation/crew_limits.csv) in each phase. The increment over uncoupled optimization ranges from 29 to 596 cost units in A and 32 to 307 in B. These are generation checks because the sampler deliberately retains only projects with an active trade-off. Independent enumeration of all 48 public and 32 private single-plant probes agreed on both optimal costs and the initial kit. The direct-response pilot used public projects only.
 
 ### Recheck the evidence
 

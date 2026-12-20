@@ -1,0 +1,17 @@
+model,run,group,replies,executions,outcome,cost_A,cost_B,selected_turn,source_sha256,reported_output_tokens,turns,largest_reported_output
+claude-opus-5-5-default,10199447,main,1,1,exact,10178,10033,1,39aa639d21e9b6ef2a00a78122bde7af09535b0dc571fae77d6fea074a63130b,6114,plan,6114
+claude-opus-5-default,10199455,main,3,0,no_complete_plan,,,,,49175,no_source|no_source|no_source,16392
+claude-sonnet-5-5-default,10199451,main,1,1,exact,10178,10033,1,87d30414122de3d5a8a499e7f024d2656ecacc6dc5317b50702da5dd2eed5ef3,7238,plan,7238
+claude-sonnet-5-default,10199484,main,2,0,quota,,,,,32781,no_source|no_source,16392
+gemini-3.8-flash,10199436,calibration,3,0,no_complete_plan,,,,,2219,no_source|no_source|no_source,1766
+gemini-4-argon,10199452,main,3,3,no_complete_plan,,,,,18019,cpu_limit|cpu_limit|cpu_limit,9741
+gemini-4-hydrogen,10199453,main,2,2,exact,10178,10033,2,e6998506c3764e82c3251091e0f298750a52631647409525106687e80e3d4bc2,17076,incomplete|plan,10879
+gemini-4-neon,10199445,main,2,2,exact,10178,10033,2,4feb9947ca1df58f27b4372f5e783328c71da36f048526320cefc232690cc6d4,24936,SyntaxError|plan,16384
+gemma-4-31b-it,10199482,main,2,2,quota,,,,,13382,cpu_limit|cpu_limit,8643
+gpt-6-astra,10199454,main,1,1,exact,10178,10033,1,f8ca66f5d706ab07b05a3e50f5a96b7b5c7bf24ed0777a57ef7e0da6dbecd41e,3700,plan,3700
+gpt-6.2-astra,10199480,main,1,1,exact,10178,10033,1,c48922602bffd8edba5c7e676bea8b76fb14515cd6aa32ea2a4eb81a487423cc,1340,plan,1340
+gpt-6.2-sol,10199479,main,1,1,exact,10178,10033,1,d069a385901e4bb9d194dbbd9cb4512c578ffba7191b46457201db46a4c73c69,2033,plan,2033
+gpt-6.3-astra,10199446,main,1,1,exact,10178,10033,1,a2ddc30ba550ecc003688d3de3c155241732ed5e54998bd039eb41d3aa7f7786,2052,plan,2052
+gpt-oss-120b,10199449,main,3,3,no_complete_plan,,,,,14765,KeyError|TypeError|TypeError,6698
+grok-4.7,10199448,main,1,1,exact,10178,10033,1,43f58b31cf9877e715b7e21013e1252900e3a7d3b3333bdc4c5d008918fd2fef,52764,plan,52764
+kimi-k3.1-pro,10199456,main,0,0,model_unavailable,,,,,0,,0

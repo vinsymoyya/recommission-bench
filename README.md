@@ -2,7 +2,13 @@
 
 **A supplier recalls one item. A second item cannot move. Demand has risen. Can an agent keep four plants running at the minimum possible cost?**
 
-[Live Kaggle leaderboard](https://www.kaggle.com/benchmarks/vinsymoyya/recommissionbench) · [Dataset](https://www.kaggle.com/datasets/vinsymoyya/recommissionbench) · [Pilot results](RESULTS.md) · [Methods](METHODS.md)
+[Python task](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-district-python/3) · [Code execution results and PLE comparison](TOOLS.md) · [Dataset](https://www.kaggle.com/datasets/vinsymoyya/recommissionbench) · [Direct-response leaderboard](https://www.kaggle.com/benchmarks/vinsymoyya/recommissionbench) · [Methods](METHODS.md)
+
+**20 December 2026 · Python changed the result.** Nine models returned complete designs for the public stress district. All nine hit both exact cost targets. Three more completed the trial without a usable design and three encountered service errors. A separate calibration run is excluded. [See the replay and cost analysis](TOOLS.md) before interpreting the original [direct-response pilot](RESULTS.md).
+
+![Exact results on additional public and held-out districts for each of the nine unchanged programs](evaluation/transfer.svg)
+
+[Read the counts as a table](evaluation/transfer.csv). Each model saw one public prompt. The figure shows the same programs running on seven additional inputs without further model calls.
 
 RecommissionBench tests whether an agent can choose equipment and plan hourly operations under uncertainty, then revise both after a change order. A forward simulator checks each decision. An exact solver establishes the cost floor. No judge model is involved.
 
@@ -12,7 +18,7 @@ RecommissionBench tests whether an agent can choose equipment and plan hourly op
 | Districts with four plants and four shared crew budgets | 12 | 12 |
 | Total paired projects | **156** | **108** |
 
-These are synthetic instances from four plant templates and one district composition. Each project has an original contract and a recall contract. The two hosted Kaggle tasks sample five public projects. The held-out projects use independent randomness and remain with the maintainer.
+These are synthetic instances from four plant templates and one district composition. Each project has an original contract and a recall contract. The two direct-response tasks sample five public projects. The Python task revisits one of them. The held-out projects use independent randomness and remain with the maintainer.
 
 ## Try a project
 
@@ -21,6 +27,8 @@ Use Python 3.11 or later. The local solver, checker and tests use only the stand
 ```sh
 python -m unittest -v
 python verify_release.py
+python audit_tools.py --check
+python audit_district.py
 python -c "from suite import read_rows; print(read_rows('data/prompts.jsonl')[0]['prompt'])"
 ```
 
@@ -71,6 +79,7 @@ These are stylized equations in benchmark units. No professional engineer has va
 * [Frozen holdout commitments](data/holdout_commitments.jsonl)
 * [Reference optimization](oracle.py), [crew allocation](district.py) and [independent enumeration](audit.py)
 * [Kaggle task builder](native.py), [verification](verify_release.py) and [unit tests](test_benchmark.py)
+* [Python task builder](tooltask.py), [submitted plans](evaluation/plans.jsonl), [held-out results](evaluation/transfer.csv) and [independent district solver](audit_district.py)
 
 ## License
 

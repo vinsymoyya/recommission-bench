@@ -1,5 +1,7 @@
 # Evaluation protocol and technical notes
 
+The [Python study](TOOLS.md) reports the hosted experiment with simulator feedback separately from the offline comparison without feedback. Both retain the original cost and feasibility rules.
+
 ## Research question
 
 Can a solver minimize total cost across multiple physical constraints, honor an information boundary, and respond optimally to a specified change order? The experiment isolates this capability with finite integer plants. It does not measure drawing quality, real building-code interpretation, document retrieval or safe operation of physical equipment.
@@ -28,7 +30,9 @@ After revelation, each path can be optimized independently for that state. The b
 
 For districts, once the kit is fixed, crew use is fixed and dispatch decisions remain local. Each site therefore offers a finite list of (cost, kit, hours, policy) packages. The allocator visits sites in order. It prunes only on a lower bound from remaining unconstrained site minima, insufficient resources even at the minimum required hours, or a dominated prefix at identical remaining resources. Cost equality is preserved for kit tie-breaking. A chooses the lexicographically smallest optimal kit vector. B uses the frozen A kit and permits any equally optimal design.
 
-The scorer recomputes all costs and state transitions, ignores no missing paths and rejects duplicate keys, non-integer controls, booleans and nonfinite values. Each submission has a 65,536-byte file limit. A single enclosing Markdown JSON fence is accepted. The generator and reference search share the transition function with replay. To reduce common-mode error, [audit.py](audit.py) independently implements the equations and enumerates complete control strings on short projects. Unit tests compare the district allocator with exhaustive Cartesian search on 64 small random tables. The larger cases have no independently implemented full oracle.
+The direct JSON scorer recomputes all costs and state transitions, ignores no missing paths and rejects duplicate keys, non-integer controls, booleans and nonfinite values. Each submission has a 65,536-byte file limit. A single enclosing Markdown JSON fence is accepted. The generator and reference search share the transition function with replay. To reduce common-mode error, [audit.py](audit.py) independently implements the equations and enumerates complete control strings on short projects. Unit tests compare the district allocator with exhaustive Cartesian search on 64 small random tables.
+
+Version 1.1 adds [a second implementation](audit_district.py) for district targets. It computes costs in one recursion over a scenario tree, then combines site options in a sparse table indexed by consumed hours. One site option can dominate another only when it uses at most the same hours in every slot and has a lower cost or an equally low cost with an earlier kit. The independent implementation agreed on both costs and the selected initial kits for all 12 public and 12 frozen districts. Shared assumptions in the written specification remain possible.
 
 ## Measurement rules
 

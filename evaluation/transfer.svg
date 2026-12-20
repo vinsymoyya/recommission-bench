@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 524" role="img">
+<title>Exact optima on additional districts by unchanged solver</title>
+<rect width="940" height="524" rx="12" fill="#f6f8fa"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#10273d">
+<text x="32" y="43" font-size="26" font-weight="700" fill="#10273d">How well did the programs transfer?</text>
+<text x="32" y="72" font-size="16" font-weight="400" fill="#465e72">Only solvers with a complete design on the original district are included.</text>
+<text x="32" y="111" font-size="13" font-weight="700" fill="#426278">PROGRAM BY MODEL</text>
+<text x="372" y="111" font-size="13" font-weight="700" fill="#426278">OTHER PUBLIC</text>
+<text x="660" y="111" font-size="13" font-weight="700" fill="#426278">HELD OUT</text>
+<rect x="22" y="121" width="896" height="32" rx="4" fill="#e9eef3"/>
+<text x="32" y="142" font-size="17" font-weight="600" fill="#10273d">Claude Opus 5.5</text>
+<text x="372" y="142" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="136" r="9" fill="#007565"/>
+<circle cx="471" cy="136" r="9" fill="#007565"/>
+<circle cx="505" cy="136" r="9" fill="#007565"/>
+<text x="660" y="142" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="136" r="9" fill="#007565"/>
+<circle cx="759" cy="136" r="9" fill="#007565"/>
+<circle cx="793" cy="136" r="9" fill="#007565"/>
+<circle cx="827" cy="136" r="9" fill="#007565"/>
+<text x="32" y="178" font-size="17" font-weight="600" fill="#10273d">Claude Sonnet 5.5</text>
+<text x="372" y="178" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="172" r="9" fill="#007565"/>
+<circle cx="471" cy="172" r="9" fill="#007565"/>
+<circle cx="505" cy="172" r="9" fill="#007565"/>
+<text x="660" y="178" font-size="17" font-weight="700" fill="#10273d">2/4</text>
+<circle cx="725" cy="172" r="9" fill="#007565"/>
+<circle cx="759" cy="172" r="9" fill="#007565"/>
+<path d="M793 161l11 11 -11 11 -11 -11z" fill="#b64b13"/>
+<path d="M827 161l11 11 -11 11 -11 -11z" fill="#b64b13"/>
+<rect x="22" y="193" width="896" height="32" rx="4" fill="#e9eef3"/>
+<text x="32" y="214" font-size="17" font-weight="600" fill="#10273d">Gemini 4 Hydrogen</text>
+<text x="372" y="214" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="208" r="9" fill="#007565"/>
+<circle cx="471" cy="208" r="9" fill="#007565"/>
+<circle cx="505" cy="208" r="9" fill="#007565"/>
+<text x="660" y="214" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="208" r="9" fill="#007565"/>
+<circle cx="759" cy="208" r="9" fill="#007565"/>
+<circle cx="793" cy="208" r="9" fill="#007565"/>
+<circle cx="827" cy="208" r="9" fill="#007565"/>
+<text x="32" y="250" font-size="17" font-weight="600" fill="#10273d">Gemini 4 Neon</text>
+<text x="372" y="250" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="244" r="9" fill="#007565"/>
+<circle cx="471" cy="244" r="9" fill="#007565"/>
+<circle cx="505" cy="244" r="9" fill="#007565"/>
+<text x="660" y="250" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="244" r="9" fill="#007565"/>
+<circle cx="759" cy="244" r="9" fill="#007565"/>
+<circle cx="793" cy="244" r="9" fill="#007565"/>
+<circle cx="827" cy="244" r="9" fill="#007565"/>
+<rect x="22" y="265" width="896" height="32" rx="4" fill="#e9eef3"/>
+<text x="32" y="286" font-size="17" font-weight="600" fill="#10273d">GPT-6 Astra</text>
+<text x="372" y="286" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="280" r="9" fill="#007565"/>
+<circle cx="471" cy="280" r="9" fill="#007565"/>
+<circle cx="505" cy="280" r="9" fill="#007565"/>
+<text x="660" y="286" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="280" r="9" fill="#007565"/>
+<circle cx="759" cy="280" r="9" fill="#007565"/>
+<circle cx="793" cy="280" r="9" fill="#007565"/>
+<circle cx="827" cy="280" r="9" fill="#007565"/>
+<text x="32" y="322" font-size="17" font-weight="600" fill="#10273d">GPT-6.2 Astra</text>
+<text x="372" y="322" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="316" r="9" fill="#007565"/>
+<circle cx="471" cy="316" r="9" fill="#007565"/>
+<circle cx="505" cy="316" r="9" fill="#007565"/>
+<text x="660" y="322" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="316" r="9" fill="#007565"/>
+<circle cx="759" cy="316" r="9" fill="#007565"/>
+<circle cx="793" cy="316" r="9" fill="#007565"/>
+<circle cx="827" cy="316" r="9" fill="#007565"/>
+<rect x="22" y="337" width="896" height="32" rx="4" fill="#e9eef3"/>
+<text x="32" y="358" font-size="17" font-weight="600" fill="#10273d">GPT-6.2 Sol</text>
+<text x="372" y="358" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="352" r="9" fill="#007565"/>
+<circle cx="471" cy="352" r="9" fill="#007565"/>
+<circle cx="505" cy="352" r="9" fill="#007565"/>
+<text x="660" y="358" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="352" r="9" fill="#007565"/>
+<circle cx="759" cy="352" r="9" fill="#007565"/>
+<circle cx="793" cy="352" r="9" fill="#007565"/>
+<circle cx="827" cy="352" r="9" fill="#007565"/>
+<text x="32" y="394" font-size="17" font-weight="600" fill="#10273d">GPT-6.3 Astra</text>
+<text x="372" y="394" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="388" r="9" fill="#007565"/>
+<circle cx="471" cy="388" r="9" fill="#007565"/>
+<circle cx="505" cy="388" r="9" fill="#007565"/>
+<text x="660" y="394" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="388" r="9" fill="#007565"/>
+<circle cx="759" cy="388" r="9" fill="#007565"/>
+<circle cx="793" cy="388" r="9" fill="#007565"/>
+<circle cx="827" cy="388" r="9" fill="#007565"/>
+<rect x="22" y="409" width="896" height="32" rx="4" fill="#e9eef3"/>
+<text x="32" y="430" font-size="17" font-weight="600" fill="#10273d">Grok 4.7</text>
+<text x="372" y="430" font-size="17" font-weight="700" fill="#10273d">3/3</text>
+<circle cx="437" cy="424" r="9" fill="#007565"/>
+<circle cx="471" cy="424" r="9" fill="#007565"/>
+<circle cx="505" cy="424" r="9" fill="#007565"/>
+<text x="660" y="430" font-size="17" font-weight="700" fill="#10273d">4/4</text>
+<circle cx="725" cy="424" r="9" fill="#007565"/>
+<circle cx="759" cy="424" r="9" fill="#007565"/>
+<circle cx="793" cy="424" r="9" fill="#007565"/>
+<circle cx="827" cy="424" r="9" fill="#007565"/>
+<circle cx="41" cy="469" r="8" fill="#007565"/>
+<text x="60" y="475" font-size="15" font-weight="600" fill="#10273d">Both optima</text>
+<path d="M218 459l10 10 -10 10 -10 -10z" fill="#b64b13"/>
+<text x="238" y="475" font-size="15" font-weight="600" fill="#10273d">Feasible but above minimum cost</text>
+<text x="32" y="505" font-size="14" font-weight="400" fill="#465e72">Each symbol counts one replay. Symbols show totals within a split and do not identify individual cases.</text>
+</g></svg>

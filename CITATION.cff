@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, cite the software and identify the split and evaluation protocol."
 title: RecommissionBench
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-20
 authors:
   - family-names: Moyya

@@ -1,0 +1,13 @@
+model,budget,task,calls,executions,output_tokens,agent_seconds,artifact_bytes,status,official_script_reward,district_pass,valid,extra_zip_entries,repacked_reward,prompt_sha256,artifact_sha256
+google/gemini-3-flash-preview,extended,wind-diaphragm-shear,6,6,15564,119.98,43691,void_register,0.0,,1.0,0,0.0,8f8b9bd081f0f464a6f11ca04f7b152c2de5336cffc593d1f9f9ffd2b0614cc8,f7048a84a2d26fda2188f2e061d3a3360810dbebe52cf4baeed482760d4d6838
+google/gemini-3-flash-preview,extended,district-stress-000,10,0,39997,156.2,0,no_python,,,,,,9603b9cd2e188c7da5031cec0b9283d9a0379f0e631a47ca77e42843b0133275,
+openai/gpt-oss-120b,extended,district-stress-000,4,4,9524,50.61,836,incomplete_plan,,,,,,9603b9cd2e188c7da5031cec0b9283d9a0379f0e631a47ca77e42843b0133275,3cfc1188cb0f116a1bd57ddb1d0a71fb94aa99506745daafa4f85e2d4ad81ac2
+openai/gpt-oss-120b,extended,wind-diaphragm-shear,10,9,6269,65.62,14256,invalid_artifact,0.0,,0.0,0,0.0,8f8b9bd081f0f464a6f11ca04f7b152c2de5336cffc593d1f9f9ffd2b0614cc8,04f0b9fac51f500c590c6cff8b09ffdc6f5687542491203cc5e4433381d85f97
+anthropic/claude-sonnet-5@default,extended,wind-diaphragm-shear,8,8,5213,123.99,0,interrupted_quota,0.0,,0.0,,,8f8b9bd081f0f464a6f11ca04f7b152c2de5336cffc593d1f9f9ffd2b0614cc8,
+anthropic/claude-sonnet-5@default,extended,district-stress-000,3,3,35923,416.34,0,interrupted_quota,,,,,,9603b9cd2e188c7da5031cec0b9283d9a0379f0e631a47ca77e42843b0133275,
+google/gemini-3-flash-preview,matched,wind-diaphragm-shear,1,0,7100,33.66,0,no_python,0.0,,0.0,,,dc3ba3ea26f6ffc4ff5ca268393a23045abbbe09719e86fcd55a515f31f3d7eb,
+google/gemini-3-flash-preview,matched,district-stress-000,1,0,8188,43.26,0,no_python,,,,,,11daaff1d2dcd572a7a33f32f5fcd1b68c63afac0285f5f94c0aa55d4f2d85d9,
+openai/gpt-oss-120b,matched,wind-diaphragm-shear,6,6,3397,63.56,28316,void_register,0.0,,1.0,2,0.0,dc3ba3ea26f6ffc4ff5ca268393a23045abbbe09719e86fcd55a515f31f3d7eb,71ece5a1200f748474672e62db555a818a9271a9cf66291e1107413b1ca99e5a
+openai/gpt-oss-120b,matched,district-stress-000,5,5,24000,128.51,0,no_artifact,,,,,,11daaff1d2dcd572a7a33f32f5fcd1b68c63afac0285f5f94c0aa55d4f2d85d9,
+anthropic/claude-sonnet-5@default,matched,wind-diaphragm-shear,6,5,14815,243.21,0,no_artifact,0.0,,0.0,,,dc3ba3ea26f6ffc4ff5ca268393a23045abbbe09719e86fcd55a515f31f3d7eb,
+anthropic/claude-sonnet-5@default,matched,district-stress-000,1,0,8197,100.38,0,no_python,,,,,,11daaff1d2dcd572a7a33f32f5fcd1b68c63afac0285f5f94c0aa55d4f2d85d9,
