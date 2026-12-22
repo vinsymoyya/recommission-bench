@@ -1,0 +1,204 @@
+{
+  "impulse": {
+    "brief": "94d63cb4390c1cc55e4a04f4461c0eef1c5edf0e7531d4135edb086dca8f2ef5",
+    "checks": [
+      {
+        "group": "scales",
+        "commitment": "1e0a3b5e18248ce879913fc3d8459177275224d8692909775571051d64f3bdd7"
+      },
+      {
+        "group": "scales",
+        "commitment": "f2981529fd14442a1465f1775410882dd9a8d2b6218b4dc67b3ccf35bba5ef6f"
+      },
+      {
+        "group": "scales",
+        "commitment": "4650c10c86610ea361bfaf5de1ff209deaa2e6c0bb475a8162ff96c145dc7dff"
+      },
+      {
+        "group": "scales",
+        "commitment": "c70756aa46ada6643b4cd6b0ada41183993c63193c87a22466e39fa6d9bac0d8"
+      },
+      {
+        "group": "scales",
+        "commitment": "ea965cd8dd39b5e9c10ef4f74bc064a8a5177828eabc44466c9c2f39f27fb483"
+      },
+      {
+        "group": "scales",
+        "commitment": "1e47c2b194eaf4d3d4198978685b26f4806216d82da2959a39ed882b7d0df03a"
+      },
+      {
+        "group": "revisions",
+        "commitment": "779234481bdd25ea176f02f914280d2ddc4710684d61452054e3bacf3069e9ea"
+      },
+      {
+        "group": "revisions",
+        "commitment": "02adfaa8fbd3e391734c3c82d088ce514945df4c853440e53a0554d3a60e3877"
+      },
+      {
+        "group": "revisions",
+        "commitment": "2952d9cdce2311f170a18d41e026636dc17b9ccaafb3b1412bba61712f3094c7"
+      },
+      {
+        "group": "revisions",
+        "commitment": "c390ba2ac3f6dc968d0fb642872523756e363b2ce2aecff800d5a677d0ecf19a"
+      },
+      {
+        "group": "revisions",
+        "commitment": "228b0ca12d6efc689e0e5428b3cd77db9efde0ed34e09d346d6c95247e0c6f8f"
+      },
+      {
+        "group": "revisions",
+        "commitment": "59f488ca89dbe3bdb3fc4946acb5c794ec23150a45b8835922856156662651e8"
+      },
+      {
+        "group": "round_once",
+        "commitment": "676309ce308a117495b9eefa9546b2d9910cdc328f12f3499f9c72bf25144754"
+      },
+      {
+        "group": "round_once",
+        "commitment": "d9cd5ebeb1787d258d91685798f17b67b114db8b156d3646252f305a598b9001"
+      },
+      {
+        "group": "round_once",
+        "commitment": "6b239c1f1d48ba19f785a7f7a2bce1a1b7f1bc5b3a629d3f8400b8937581c37e"
+      },
+      {
+        "group": "round_once",
+        "commitment": "7e2b26b8553f416e7635e9ac17e010f3bf85556c64d0be87618ec29848c9c6bc"
+      },
+      {
+        "group": "round_once",
+        "commitment": "3f3de1f0d8b60280689d871122644f9e9a573ae058685a61bb5af9682bfc0c2d"
+      },
+      {
+        "group": "round_once",
+        "commitment": "6ff76422231fa292950fa55af15015781d10ffd9ea37f34f5310b38032223c9c"
+      },
+      {
+        "group": "mixed",
+        "commitment": "bf1cd1ed48fe2cfcd6d768516ab3b96e0785f2cb9d67fff2a0738aab3c839786"
+      },
+      {
+        "group": "mixed",
+        "commitment": "a7f263771164bbf28dc40b2fd96f38b02a9bcdf3c33b6c777400f4039cd7df8d"
+      },
+      {
+        "group": "mixed",
+        "commitment": "a20c7d7f1288422f5510ec08b5c806d321ac53026f0ca9509ca1455b547fa084"
+      },
+      {
+        "group": "mixed",
+        "commitment": "47e2f3487cff2da226a8920f1764d819721d9dcbcb9a930f8e50a43d2b8b2f49"
+      },
+      {
+        "group": "mixed",
+        "commitment": "8c79a9735b97ea245e6d9b04456a2dd0db360f5d250b2202d2e984401531267e"
+      },
+      {
+        "group": "mixed",
+        "commitment": "e227243876a89a9ea65ecbe1ac04211c3516d4576b07e453ae4ae0168ce0f8b6"
+      }
+    ]
+  },
+  "ride": {
+    "brief": "f3c1e7f992d74372fb6ac2c18eab9629eedd6d7bf9cb5ec673549468f7f3e478",
+    "checks": [
+      {
+        "group": "window",
+        "commitment": "301b5c064526b82a3237b652a1ecc4bfeef2d8ea53df34c7491b6afbd6584f14"
+      },
+      {
+        "group": "window",
+        "commitment": "56839fb9886ce5c360eb743c434d98ec90eee7e8d9570fe569661b33cdf98ebb"
+      },
+      {
+        "group": "window",
+        "commitment": "fee28ccaae0dcc81606e96bc84bc961fa119e98f917f961165904237a1f68776"
+      },
+      {
+        "group": "window",
+        "commitment": "4421687b61cd31cee36093a30356a802b64fef3f64fccf24280406c85a7db180"
+      },
+      {
+        "group": "window",
+        "commitment": "9a7a24e7abd4dcc0ef68d035678fc27001c9ab55c2a43db5bd17d6451300d770"
+      },
+      {
+        "group": "window",
+        "commitment": "afb830eef4de9401aafa50af3a50583a286e0bf7fc81102749185379e06f2614"
+      },
+      {
+        "group": "latch",
+        "commitment": "34158cab25bcf773f819d98faa783967c78698267c3cea0d06670b560d39deca"
+      },
+      {
+        "group": "latch",
+        "commitment": "860f56d624cf881c251bcaf358f96d9df19e7737d24eea9126b980ca1243075e"
+      },
+      {
+        "group": "latch",
+        "commitment": "b964a8d9e3af702d256a23cef706939348c0a684658e53f7fd4ff358b3ead671"
+      },
+      {
+        "group": "latch",
+        "commitment": "1d05020ab7f480bc778f430f4d3f9bf534d06b7632a4f073984fa5dc7413778e"
+      },
+      {
+        "group": "latch",
+        "commitment": "7c4f59d6d315c6f2f27ffca6dca2d38b53c4a42c0f2deecc0336dae16dac8d2d"
+      },
+      {
+        "group": "latch",
+        "commitment": "70f09b820448832946625bd81be293bd698f402f9b5dac3f695ed492a4a63028"
+      },
+      {
+        "group": "restart",
+        "commitment": "cd8e6b4d207237dd98e1cce9a6291b2b43155180227b474d0789fb2257935171"
+      },
+      {
+        "group": "restart",
+        "commitment": "1c89cd2fc541c6328732d1d947e084e0aa6f7d0aaed9d4586ef275edb41c879b"
+      },
+      {
+        "group": "restart",
+        "commitment": "fb2ee88533a3530e29555358f1d28ff2ae44dbe8472fa8e0b7ce63cd5de9ffdf"
+      },
+      {
+        "group": "restart",
+        "commitment": "f3b13b3a2997b864ea9a4af955baebc73c4e48a30aa6061a359221968923d837"
+      },
+      {
+        "group": "restart",
+        "commitment": "921b5c50264c5dbdc3358d7513077b631533e1679ad303ecb6810180798494f1"
+      },
+      {
+        "group": "restart",
+        "commitment": "beec3eeb6ed6e202e00646309bcc3b3c81eb3fb386b807128f1bcef54ed6b53e"
+      },
+      {
+        "group": "fleet",
+        "commitment": "98e1f045cb0428ba60a5fd594b4a06b01b74e06a0bb5bb7a869a72896170ece3"
+      },
+      {
+        "group": "fleet",
+        "commitment": "e09e8c810b544d2ab7edf7b0a76f54ed037449da6c233bf14cafcbfcb664b039"
+      },
+      {
+        "group": "fleet",
+        "commitment": "95f5357c0bb1bf4757ae99a169059688c64957596df2627abdefb5b947190793"
+      },
+      {
+        "group": "fleet",
+        "commitment": "44cacc095a54dcf260fbed56f6e4f8ec4e9435de0aebe24fafc8a8fbb3ccd68c"
+      },
+      {
+        "group": "fleet",
+        "commitment": "083e41d181e8233440e9fb6a0c7fbeb3393f0003f20ace6a71acc34a0ff0a861"
+      },
+      {
+        "group": "fleet",
+        "commitment": "8a6f969045d6d1a0928bc484d04453c7a7cd902af9c93adbb068fba9f526fb74"
+      }
+    ]
+  }
+}
