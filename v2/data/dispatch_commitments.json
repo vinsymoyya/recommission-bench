@@ -1,0 +1,37 @@
+{
+  "brief": "6a846b29dd871b7b2768e5fdcc41ab5dad430d07b1e1a3658a141dfbeb089ff6",
+  "checks": [
+    {
+      "group": "shared_prefix",
+      "commitment": "51ad7a08ae288c36004bec6de89a465aee35910ebbed443ce7996a31583497e1"
+    },
+    {
+      "group": "shared_prefix",
+      "commitment": "6ca9ab9de45988b0e18d5bd06082b3caabb7b06054b3d3ee79f07cdcd899f3f9"
+    },
+    {
+      "group": "early_split",
+      "commitment": "4ef44596d80e84165d66166cbd257ad53b9df5a6c171a2cd033de4932dbf7489"
+    },
+    {
+      "group": "early_split",
+      "commitment": "40f054192204d7234464adf34f85fd8d9116ea6f1165aa6f5d2e680ccec03c0f"
+    },
+    {
+      "group": "late_split",
+      "commitment": "c0bc5ae9726d2950ec59fc2b40a2a10a1ca421de1c8ed68cfaf0fb2c2a91fe51"
+    },
+    {
+      "group": "late_split",
+      "commitment": "9254534f7b6c6c3f6e833746a089ba5d5a4629acf0fbe36174e3637a376c9fd5"
+    },
+    {
+      "group": "long_horizon",
+      "commitment": "4d8cf2da7a3a39a709c8bb3d708d9e4727bf2648defadda5dab08a86c7e48b22"
+    },
+    {
+      "group": "long_horizon",
+      "commitment": "1e42befedd7c3424d4153878daa77632ddb59ebdb34fecdfc5a1fc0802d106a4"
+    }
+  ]
+}
