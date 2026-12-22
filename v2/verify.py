@@ -1,5 +1,5 @@
 """Check Kaggle transcripts, scores and logs, and grade frozen programs offline."""
-from collections import Counter
+from collections import Counter,defaultdict,deque
 from pathlib import Path
 import csv
 import hashlib
@@ -32,7 +32,8 @@ def csvfile(path,rows):
 
 def native(name):
     logs = "\n".join(p.read_text(encoding="utf-8-sig") for p in
-                     (RUNS/f"ready-{name}.log",RUNS/f"v2-{name}.log",RUNS/f"last-{name}.log")
+                     (RUNS/f"ready-{name}.log",RUNS/f"v2-{name}.log",RUNS/f"last-{name}.log",
+                      RUNS/f"end-{name}.log")
                      if p.exists())
     sections = re.split(r"Logs for (.*?) \(Run (\d+)\) \[(.*?)\]",logs)[1:]
     if not sections:
@@ -48,6 +49,7 @@ def native(name):
         data = json.loads(file.read_bytes())
         result = data["results"][0]["dictResult"]
         sources = {}
+        calls = defaultdict(deque)
         for chat in data["conversations"]:
             for q in chat.get("requests",[]):
                 content = q["contents"][-1]
@@ -55,24 +57,34 @@ def native(name):
                     continue
                 metrics = q.get("metrics",{})
                 parts = [p["text"] for p in content["parts"] if "text" in p]
+                seen = set()
                 for raw in parts+["".join(parts),"\n".join(parts)]:
-                    code = extract(raw) if name=="repairs" else source_text(raw)
-                    key = digest(code) if name=="repairs" else sha(code)
+                    code = extract(raw) if name in ("repairs","dispatch") else source_text(raw)
+                    key = digest(code) if name in ("repairs","dispatch") else sha(code)
                     sources[key] = (code,dict(inputs=metrics.get("inputTokens"),out=metrics.get("outputTokens")))
+                    if key not in seen:
+                        calls[key].append(sources[key][1])
+                        seen.add(key)
         meta = dict(model=model,run=num,provider="Kaggle",task=name)
-        if name=="repairs":
-            for task in PUBLIC:
+        if name in ("repairs","dispatch"):
+            if name=="dispatch":
+                from v2.restoration import DEMO,dispatch_prompt
+                from v2.dispatch_vault import verified
+                briefs={"dispatch":dispatch_prompt(verified(DEMO))}
+            else:
+                briefs={task:prompt(task) for task in PUBLIC}
+            for task,text in briefs.items():
                 events = [json.loads(m) for m in re.findall(r"PATCH_TURN "+task+r" (.*)",section)]
                 assert events and (events[-1]["status"]=="matched")==result[task+"_example"]
                 chosen = re.search(r"PATCH_FINAL "+task+r" (\w+)",section)[1]
                 src = None if chosen==digest(None) else sources[chosen][0]
-                usage = [sources[e["source"]][1] for e in events]
-                yield dict(meta,task=task,prompt=digest(prompt(task)),source=src,usage=usage,events=events)
+                usage = [calls[e["source"]].popleft() for e in events]
+                yield dict(meta,task=task,prompt=digest(text),source=src,usage=usage,events=events)
         else:
             libraries = re.search(r"RCB2_ADAPTER .*?> (.*)",section)[1].strip()
             events = [json.loads(m) for m in re.findall(r"RCB2_TURN (.*)",section)]
             assert events
-            usage = [sources[e["source_sha256"]][1] for e in events]
+            usage = [calls[e["source_sha256"]].popleft() for e in events]
             final = json.loads(re.search(r"RCB2_FINAL (.*)",section)[1])
             assert result==final["grade"],(result,final["grade"])
             yield dict(meta,project=KEYS[name],events=events,libraries=libraries,usage=usage,**final)

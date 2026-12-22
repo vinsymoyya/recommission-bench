@@ -1,0 +1,7 @@
+model,run,calls,executed,example,correct,wrong,invalid,checked,outcome
+gpt-6-astra,10275606,1,1,True,8,0,0,8,pass
+claude-sonnet-5-5-default,10275605,2,2,True,8,0,0,8,pass
+gemini-4-neon,10275604,3,0,False,0,0,0,0,no_complete_public_result
+claude-opus-5-5-default,10275603,1,1,True,8,0,0,8,pass
+gpt-6.3-astra,10275602,1,1,True,8,0,0,8,pass
+gemini-3.8-flash,10275529,3,0,False,0,0,0,0,no_complete_public_result

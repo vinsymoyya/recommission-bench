@@ -1,0 +1,17 @@
+project,provider,model,run,calls,executed,designs,outcome,cost,gap_pct,equals_control
+island-00,Kaggle,gpt-6-astra,10272976,1,1,1,exact,32678,0.0,False
+island-00,Kaggle,claude-sonnet-5-5-default,10272969,1,1,1,exact,32678,0.0,False
+island-00,Kaggle,gemini-4-neon,10272967,4,3,1,within_budget,32815,0.41924,True
+island-00,Kaggle,claude-opus-5-5-default,10272960,1,1,1,exact,32678,0.0,False
+island-00,Kaggle,gpt-6.3-astra,10272953,2,2,2,exact,32678,0.0,False
+island-00,Kaggle,gemini-3.8-flash,10270056,1,1,1,exact,32678,0.0,False
+island-00,Kaggle,grok-4.7,10272968,4,4,0,missing,,,False
+island-03,Kaggle,gpt-6-astra,10275197,1,1,1,exact,37560,0.0,False
+island-03,Kaggle,gemini-4-neon,10275194,4,4,1,over_budget,39680,5.6443,True
+island-03,Kaggle,claude-opus-5-5-default,10275193,1,1,1,exact,37560,0.0,False
+island-03,Kaggle,gpt-6.3-astra,10275192,2,2,2,exact,37560,0.0,False
+island-03,Kaggle,claude-sonnet-5-5-default,10275196,4,4,4,within_budget,37671,0.29553,False
+island-03,Kaggle,gemini-3.8-flash,10274123,4,4,3,within_budget,37671,0.29553,False
+island-00,HF GPU,unsloth/Qwen3.6-35B-A3B-GGUF,qwen35,2,1,1,exact,32678,0.0,False
+island-00,HF GPU,Qwen/Qwen3-8B,qwen8,4,4,4,within_budget,32815,0.41924,True
+island-03,HF GPU,Qwen/Qwen3-8B,stress-qwen8,4,4,0,missing,,,False
