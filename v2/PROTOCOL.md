@@ -27,3 +27,7 @@ The fixed first challenge is island-00. Choose the plan before learning which fe
 ## Release integrity
 
 The public generator is independent of model outputs. Publish every case with its incumbent and certificate status. A time-limited lower bound is not an optimality certificate. Only closed gaps can be used for exact scoring. Keep the hidden instances local and publish commitments. Code and data are synthetic and have no professional validation.
+
+## Exploratory extension on 22 December 2026
+
+The first pilot revealed that the example heuristic alone clears island-00. Retain all first-pilot runs. Before running any agent on the three larger islands, select the one with the largest relative gap after the same deterministic descent. This selects island-03. Apply the original four-call budget, stopping rule and 0.5% acceptance criterion. Label this adaptive selection explicitly and report results separately. The hosted incident workbench uses a requested 8,192 output tokens per call. The Kaggle native workbench displays public example matches only. Only the separate offline evaluation can issue an incident verdict.
