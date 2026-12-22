@@ -17,6 +17,8 @@ impulse,HF local,rcb-lfm25-instruct:latest,lfm-impulse,3,3,False,0,0,0,0,no_comp
 ride,HF local,rcb-lfm25-instruct:latest,lfm-ride,3,3,False,0,0,0,0,no_complete_public_result
 impulse,HF local,hf.co/unsloth/Qwen3.5-2B-GGUF:UD-Q4_K_XL,qwen-impulse,3,3,False,0,24,0,24,engineering_miss
 ride,HF local,hf.co/unsloth/Qwen3.5-2B-GGUF:UD-Q4_K_XL,qwen-ride,3,3,False,0,24,0,24,engineering_miss
+impulse,HF GPU,unsloth/Qwen3.6-35B-A3B-GGUF,repair-qwen35,3,1,True,24,0,0,24,pass
+ride,HF GPU,unsloth/Qwen3.6-35B-A3B-GGUF,repair-qwen35,3,1,False,0,24,0,24,engineering_miss
 impulse,HF GPU,Qwen/Qwen3-8B,repair-qwen8,1,1,True,6,18,0,24,engineering_miss
 ride,HF GPU,Qwen/Qwen3-8B,repair-qwen8,3,3,False,0,24,0,24,engineering_miss
 impulse,control,starter,starter,0,0,False,0,24,0,24,engineering_miss

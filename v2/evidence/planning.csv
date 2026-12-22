@@ -14,4 +14,5 @@ island-03,Kaggle,claude-sonnet-5-5-default,10275196,4,4,4,within_budget,37671,0.
 island-03,Kaggle,gemini-3.8-flash,10274123,4,4,3,within_budget,37671,0.29553,False
 island-00,HF GPU,unsloth/Qwen3.6-35B-A3B-GGUF,qwen35,2,1,1,exact,32678,0.0,False
 island-00,HF GPU,Qwen/Qwen3-8B,qwen8,4,4,4,within_budget,32815,0.41924,True
+island-03,HF GPU,unsloth/Qwen3.6-35B-A3B-GGUF,stress-qwen35,4,1,1,over_budget,37820,0.69223,False
 island-03,HF GPU,Qwen/Qwen3-8B,stress-qwen8,4,4,0,missing,,,False

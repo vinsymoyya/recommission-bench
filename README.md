@@ -1,5 +1,15 @@
 # RecommissionBench
 
+## Version 2.0 · 22 December 2026
+
+Repair a spacecraft telemetry importer and a wind fleet monitor. Then choose equipment for a district where a water transfer can overload a different electrical feeder. Python execution is enabled. Two independent calculations check each incident answer. Incomplete outputs are counted separately.
+
+[Verified results](v2/RESULTS.md) · [Incident sources and practice grader](v2/README.md) · [Protocol](v2/PROTOCOL.md) · [Kaggle data](https://www.kaggle.com/datasets/vinsymoyya/recommissionbench)
+
+Run a [public incident repair](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-v2-repairs/1), [restoration pricing](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-v2-dispatch/1), the [island pilot](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-v2-island/1) or the [larger stress test](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-v2-stress/1). The public repair and pricing notebooks grade examples only. The [48 incident checks](v2/evidence/repairs.csv) and [eight restoration trees](v2/evidence/dispatch.csv) were evaluated offline. The original leaderboard below covers version 1.
+
+## Version 1 · supplier recall
+
 **A supplier recalls one item. A second item cannot move. Demand has risen. Can an agent keep four plants running at the minimum possible cost?**
 
 [Python task](https://www.kaggle.com/benchmarks/tasks/vinsymoyya/recommissionbench-district-python/3) · [Code execution results and PLE comparison](TOOLS.md) · [Dataset](https://www.kaggle.com/datasets/vinsymoyya/recommissionbench) · [Direct-response leaderboard](https://www.kaggle.com/benchmarks/vinsymoyya/recommissionbench) · [Methods](METHODS.md)
